@@ -1,0 +1,16 @@
+Central 911 utiliza tres imágenes PNG de Twemoji 14.0.2.
+Autoría: Twitter, Inc. y otros colaboradores de Twemoji.
+Archivos originales: https://github.com/twitter/twemoji/tree/v14.0.2/assets/72x72
+Licencia de las imágenes: Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+La licencia completa se incluye en LICENSE-GRAPHICS.txt.
+
+🚒 U+1F692   1f692.png   Camión de bomberos
+🚓 U+1F693   1f693.png   Patrulla
+🚑 U+1F691   1f691.png   Ambulancia
+
+Los PNG se distribuyen sin modificaciones. Al dibujarlos en la pantalla,
+Swing ajusta su tamaño y los refleja según el sentido del movimiento.
+
+Las tres sedes y los pictogramas de incidentes fueron dibujados para
+Central 911 con Graphics2D. Se encuentran en la clase Dibujos.
